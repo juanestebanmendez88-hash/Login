@@ -1,0 +1,129 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Orbitron", "Segoe UI", sans-serif; /* tipografía futurista */
+}
+
+/* Fondo con gradiente animado */
+body {
+  min-height: 100vh;
+  background: linear-gradient(270deg, #ff416c, #ff4b2b, #1a2b49, #764ba2);
+  background-size: 600% 600%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: gradientMove 12s ease infinite;
+  color: #fff;
+}
+
+/* Animación del gradiente */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Contenedor principal */
+.container {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 2.5rem;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.6);
+  border: 2px solid #ffda79;
+  animation: fadeIn 1s ease;
+}
+
+/* Títulos */
+.container h1,
+.container h2 {
+  margin-bottom: 1.5rem;
+  color: #ffda79; /* dorado gamer */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px #ffda79;
+}
+
+/* Formularios */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+label {
+  text-align: left;
+  font-weight: bold;
+  color: #f5f5f5;
+}
+
+input {
+  padding: 12px;
+  border: 2px solid #ffda79;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transition: all 0.3s;
+}
+
+input:focus {
+  border-color: #ff4b2b;
+  box-shadow: 0 0 10px #ff4b2b;
+}
+
+/* Botones */
+button {
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff4b2b;
+}
+
+/* Links */
+a {
+  display: inline-block;
+  margin: 12px 8px;
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #764ba2, #667eea);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+a:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #667eea;
+}
+
+/* Resultados */
+p {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
